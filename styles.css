@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 1000px;
+
+}
+
+.card {
+    background-color: white;
+    max-width: 500px;
+    width: 100%;
+    position: relative;
+}
+
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 12px;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.card-secondtitle {
+    font-size: 12px;
+    color: BLACK;
+}
+
+.card-menu {
+    position:absolute;
+    top: 10px;
+    right: 12px;
+    padding: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+
+img {
+    width: 100%;
+    display: block;
+}
+
+
+.icon {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    width:100%;
+    justify-content: space-between;
+}
+
+.icon-left {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.icon-save {
+    font-size: 24px;
+    margin-left:auto;
+    cursor: pointer;
+    color: black;
+}
+.footer-info {
+    padding: 0 12px 8px;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.footer-description {
+    padding: 0 12px 14px;
+    font-size: 14px;
+    line-height: 16px;
+    color: black;
+}
